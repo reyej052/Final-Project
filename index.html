@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Luxury in the Layout</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Fonts: DM Sans + Fraunces -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Fraunces:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress">
+    <div class="scroll-progress__bar"></div>
+  </div>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <div class="site-header__left">
+        <span class="site-tag">design &amp; data story</span>
+        <h1 class="site-title">Luxury in the Layout</h1>
+      </div>
+      <nav class="site-nav">
+        <a href="#page-hero">Intro</a>
+        <a href="#page-1">Story</a>
+        <a href="#page-3">Brands</a>
+        <a href="#page-4">Chart</a>
+        <a href="#page-5">Wrap</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- PAGE 0: HERO / HYPOTHESIS -->
+    <section class="page page--hero" id="page-hero">
+      <div class="page__inner page__inner--narrow">
+        <p class="eyebrow">Hypothesis</p>
+        <h2 class="hero-heading">
+          The more minimalist a fashion brand’s website, the more luxurious it feels —
+          and the more it can charge.
+        </h2>
+        <p class="hero-sub">
+          Luxury sites don’t yell. They whisper. A giant image, quiet typography, and a
+          whole lot of nothing. This project asks:
+          <strong>does that empty space actually make brands feel richer, and does that
+          feeling show up in their revenue?</strong>
+        </p>
+
+        <button class="hero-cta" id="startScroll">
+          Start the scroll ↓
+        </button>
+      </div>
+    </section>
+
+    <!-- PAGE 1 -->
+    <section class="page" id="page-1">
+      <div class="page__inner page__inner--narrow">
+        <p class="eyebrow">01 · First glance</p>
+        <h2>Before you read a single word, the homepage has already priced itself.</h2>
+        <p>
+          When you land on Chanel, Hermès, or Louis Vuitton, the layout is doing quiet
+          math in your head. One image. One logo. Navigation that behaves like a
+          whisper, not a shout.
+        </p>
+        <p>
+          All that breathing room is a flex:
+          <em>we don’t need to fight for your attention; you came here on purpose.</em>
+        </p>
+      </div>
+    </section>
+
+    <!-- PAGE 2 -->
+    <section class="page" id="page-2">
+      <div class="page__inner page__inner--narrow">
+        <p class="eyebrow">02 · Turning vibes into variables</p>
+        <h2>Give every homepage a “minimalism score.”</h2>
+        <p>
+          To turn the feeling into data, each brand gets two numbers:
+        </p>
+        <ul class="plain-list">
+          <li><strong>Minimalism score</strong> – how stripped-back the layout is.</li>
+          <li><strong>Annual revenue</strong> – how much money that brand made.</li>
+        </ul>
+        <p>
+          More whitespace, fewer buttons, fewer overlapping elements → higher score.
+          Busy carousels, banners, and crowded text → lower score.
+        </p>
+      </div>
+    </section>
+
+    <!-- PAGE 3: BRAND GALLERY -->
+    <section class="page page--gallery" id="page-3">
+      <div class="page__inner">
+        <header class="page-header">
+          <p class="eyebrow">03 · Your turn</p>
+          <h2>Which homepage feels the most luxurious to you?</h2>
+          <p>
+            Each panel below stands in for a fashion homepage. Hover to peek. Then
+            click the one that feels the most “high-end” — that brand will glow on the
+            chart.
+          </p>
+        </header>
+
+        <div class="brand-grid">
+          <button class="brand-card" data-brand="Chanel">
+            <div class="brand-thumb">
+              <img src="assets/chanel.png" alt="Chanel homepage" />
+            </div>
+            <p class="brand-name">Chanel</p>
+          </button>
+
+          <button class="brand-card" data-brand="Hermès">
+            <div class="brand-thumb">
+              <img src="assets/hermes.png" alt="Hermès homepage" />
+            </div>
+            <p class="brand-name">Hermès</p>
+          </button>
+
+          <button class="brand-card" data-brand="Louis Vuitton">
+            <div class="brand-thumb">
+              <img src="assets/louis-vuitton.png" alt="Louis Vuitton homepage" />
+            </div>
+            <p class="brand-name">Louis Vuitton</p>
+          </button>
+
+          <button class="brand-card" data-brand="Dior">
+            <div class="brand-thumb">
+              <img src="assets/dior.png" alt="Dior homepage" />
+            </div>
+            <p class="brand-name">Dior</p>
+          </button>
+
+          <button class="brand-card" data-brand="Gucci">
+            <div class="brand-thumb">
+              <img src="assets/gucci.png" alt="Gucci homepage" />
+            </div>
+            <p class="brand-name">Gucci</p>
+          </button>
+
+          <button class="brand-card" data-brand="Prada">
+            <div class="brand-thumb">
+              <img src="assets/prada.png" alt="Prada homepage" />
+            </div>
+            <p class="brand-name">Prada</p>
+          </button>
+
+          <button class="brand-card" data-brand="Balenciaga">
+            <div class="brand-thumb">
+              <img src="assets/balenciaga.png" alt="Balenciaga homepage" />
+            </div>
+            <p class="brand-name">Balenciaga</p>
+          </button>
+
+          <button class="brand-card" data-brand="Saint Laurent">
+            <div class="brand-thumb">
+              <img src="assets/saint-laurent.png" alt="Saint Laurent homepage" />
+            </div>
+            <p class="brand-name">Saint Laurent</p>
+          </button>
+
+          <button class="brand-card" data-brand="Bottega Veneta">
+            <div class="brand-thumb">
+              <img src="assets/bottega-veneta.png" alt="Bottega Veneta homepage" />
+            </div>
+            <p class="brand-name">Bottega Veneta</p>
+          </button>
+        </div>
+
+        <p class="brand-selection" id="brandSelectionMsg">
+          Hover to explore. Click a panel to choose your favorite homepage.
+        </p>
+      </div>
+    </section>
+
+    <!-- PAGE 4: FULL-SCREEN SCATTER CHART -->
+    <section class="page page--charts" id="page-4">
+      <div class="page__inner page__inner--charts">
+        <div class="scatter-intro">
+          <p class="eyebrow">04 · Minimalism vs. money</p>
+          <h2>Do the quietest layouts live in the richest corner?</h2>
+          <p>
+            Each logo is a brand. Left-to-right is its
+            <strong>minimalism score</strong>. Bottom-to-top is its
+            <strong>annual revenue</strong> in a chosen year.
+          </p>
+
+          <label class="chart-control">
+            Year
+            <select id="scatterYear"></select>
+          </label>
+
+          <p class="chart-note">
+            Your chosen homepage is outlined in purple. Numbers are placeholders you
+            can swap with your real dataset.
+          </p>
+        </div>
+
+        <div class="scatter-wrapper">
+          <div class="scatter-plot" id="scatterPlot">
+            <!-- Points injected via JS -->
+          </div>
+          <div class="scatter-axis-label scatter-axis-label--x">
+            more clustered &nbsp; ← &nbsp;
+            Minimalism score
+            &nbsp; → &nbsp; more minimal
+          </div>
+          <div class="scatter-axis-label scatter-axis-label--y">
+            ↑ higher annual revenue (USD billions)
+          </div>
+        </div>
+
+        <p class="chart-caption" id="scatterCaption">
+          Loading chart…
+        </p>
+      </div>
+    </section>
+
+    <!-- PAGE 5: WRAP -->
+    <section class="page" id="page-5">
+      <div class="page__inner page__inner--narrow">
+        <p class="eyebrow">05 · What it suggests</p>
+        <h2>Minimalism behaves like a price tag with no numbers on it.</h2>
+        <p>
+          In this prototype, the most stripped-back sites drift to the upper-right:
+          cleaner layouts, higher revenue. It doesn’t prove that whitespace causes
+          sales, but it matches the way luxury has trained us:
+          <strong>the quieter the page, the more we assume it can charge.</strong>
+        </p>
+        <p class="wrap-note">
+          Plug in your real minimalism scores, revenue data, and regression results to
+          turn this scroll into a full research story — from “this feels expensive” to
+          “here’s the evidence.”
+        </p>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>Prototype for a design &amp; data story on luxury fashion websites.</p>
+    </footer>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
